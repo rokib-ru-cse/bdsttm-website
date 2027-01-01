@@ -1,0 +1,19 @@
+# BDSTTM website — complete GitHub upload package
+
+Upload every file and folder in this ZIP to the ROOT of your existing GitHub repository `bdsttm-website`.
+
+Expected root files:
+- `index.html` — homepage
+- `2027-plan.html` — 2027 annual plan
+- `style.css` — styles
+- `script.js` — mobile navigation and year
+- `assets/favicon.svg` — site icon
+
+## Upload
+1. Open https://github.com/rokib-ru-cse/bdsttm-website
+2. Click Add file → Upload files.
+3. Extract this ZIP on your device first. Select all files and the `assets` folder contents. Upload them so `index.html` and `2027-plan.html` are directly at repository root (not inside a nested folder).
+4. Commit changes to `main`.
+5. If Cloudflare Pages is connected to this repository and production branch, it will deploy automatically.
+
+The plan is a proposal and should be reviewed by the relevant mashwara/responsible people before adoption.
